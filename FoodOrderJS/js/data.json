@@ -1,0 +1,19 @@
+[
+    {
+        "firstName":"אילה",
+        "lastName":"גליק",
+        "userName":123,
+        "password":123,
+        "email":"054a.com",
+        "confirm":"true"
+    },
+    {
+        "firstName":"דיני",
+        "lastName":"רוזנברג",
+        "userName":456,
+        "password":456,
+        "email":"c@gmail.com",
+        "confirm":"true"
+    }
+                               
+]

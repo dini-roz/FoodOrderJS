@@ -1,0 +1,329 @@
+[
+    {
+        "name":"בורקס" ,
+        "category":"1",
+        "price":"10",
+       
+        "src":"../picters/p1.jpg"    }
+    ,   {
+        "name":"פסטה בחתיחות בשר" ,
+        "category":"4",
+        "price":"15",
+        "src":"../picters/p2.jpg" 
+    
+            }
+    ,   {
+      
+        "name":"מגוון סלטים" ,
+        "category":"2",
+        "price":"5",
+        "src":"../picters/p3.WEBP" 
+    
+            }
+    ,   {
+      
+        "name":"תחינה" ,
+        "category":"2",
+        "price":"5",
+        "src":"../picters/p4.webp" 
+    
+           }
+    ,   {
+        "name":"בלינצעס" ,
+        "category":"1",
+        "price":"10",
+        "src":"../picters/p5.jpg" 
+    
+         }
+    ,   {
+        "name":"סלט כרוב" ,
+        "category":"2",
+        "price":"5",
+        "src":"../picters/p6.jpg" 
+    
+          }
+    ,   {
+        "name":"שניצלים אפוים" ,
+        "category":"3",
+        "price":"25",
+        "src":"../picters/p7.jpg" 
+    
+           }
+    ,   {
+        "name":"קוביות בשר" ,
+        "category":"3",
+        "price":"35",
+        "src":"../picters/p8.jpg" 
+    
+           }
+    ,   {
+        "name":"תפוח אדמה צלוי" ,
+        "category":"4",
+        "price":"10",
+        "src":"../picters/p9.jpg" 
+    
+            }
+    ,   {
+         "name":"קוביות תפוח אדמה" ,
+        "category":"4",
+        "price":"10",
+        "src":"../picters/p10.jpg" 
+    
+           }
+    ,   {
+        "name":"תפוח אדמה ברוטב צילי" ,
+        "category":"4",
+         "price":"10",
+        
+         "src":"../picters/p11.jpg"    
+         }
+    ,   {
+      "name":"תפוח אדמה עם בטטה" ,
+       "category":"4",
+      "price":"10",
+    
+       "src":"../picters/p12.jpg"  
+      }
+    ,  
+      {
+      "name":"אורז עם פיצוחים" ,
+       "category":"4",
+     "price":"10",
+               
+      "src":"../picters/p13.jpg"  
+      }
+    ,  
+     {
+      "name":"אורז לבן" ,
+      "category":"4",
+     "price":"10",
+                    
+     "src":"../picters/p14.jpg"    }
+     ,   {
+      "name":"דג נסיכה" ,
+     "category":"3",
+     "price":"20",
+                        
+      "src":"../picters/p15.jpg"    }
+               ,   {
+      "name":"סלט כרוב" ,
+      "category":"2",
+     "price":"5",
+                            
+      "src":"../picters/p17.jpg"  
+      }
+    , 
+       {
+        "name":" שניצלים" ,
+       "category":"3",
+      "price":"25",
+                                
+         "src":"../picters/p18.jpg"  
+          }
+
+    ,   {
+
+     "name":"רוטב פטריות" ,
+       "category":"1",
+      "price":"10",
+                                    
+      "src":"../picters/p19.jpg"  
+      }
+    ,
+         {
+         "name":"פסטה צבעונית" ,
+            "category":"15",
+        "price":"350",
+                                        
+     "src":"../picters/p20.jpg" 
+      }
+    , 
+       {
+     "name":" אסדו" ,
+     "category":"3",
+      "price":"35",
+                                            
+      "src":"../picters/p23.jpg" 
+       }
+    ,
+       {
+       "name":"בורקס ברוטב ובצל" ,
+       "category":"1",
+      "price":"10",
+                                                
+       "src":"../picters/p24.png"   
+     }
+    ,
+       {
+     "name":" שניצלים",
+     "cateacgory":"3",
+        "price":"25",
+                                                       
+       "src":"../picters/p25.jpg" 
+       }
+    , 
+        {
+         
+        "name":"פסטה בעלים " ,
+             "category":"4",
+            "price":"25",
+              "src":"../picters/p26.jpg" 
+                                                    
+           }
+
+        , 
+           {
+                                                      
+           "name":"בורקס במילוי בשר" ,
+           "category":"1",
+         "price":"20",
+            "src":"../picters/p27.webp" 
+                                                
+         }
+        , 
+           {
+                                                      
+          "name":"חזות" ,
+       "category":"3",
+        "price":"25",
+      "src":"../picters/p28.jpg" 
+                }
+       ,   
+       
+       {
+               "name":"רולדה" ,
+           "category":"3",
+          "price":"35",
+       "src":"../picters/p29.jpg" 
+                                                
+       }
+    , 
+      {
+     "name":"סלט עם פיצוחים" ,
+       "category":"2",
+      "price":"10",
+     "src":"../picters/.p30.jpg" 
+                                                    
+       }
+
+     
+    ,
+          {
+       "name":"סלט עגבניות" ,
+       "category":"1",
+     "price":"10",
+      "src":"../picters/p31.jpg" 
+                                                
+     }
+                                                     
+                                                    
+                                                     
+    ,   {
+            "name":"עוף צלוי" ,
+         "category":"3",
+          "price":"25",
+        "src":"../picters/p33.jpg" 
+                                                    
+         }
+    , 
+            {
+       "name":"אורז עם גזר ואפונה" ,
+      "category":"4",
+      "price":"10",
+     "src":"../picters/p34.webp" 
+                                                    
+     }
+    ,
+       {
+      "name":"בלינצעס" ,
+      "category":"1",
+      "price":"10",
+                                                        
+     "src":"../picters/p35.jpg"   
+      }
+    , 
+      {
+     "name":"חסה ופיצוחים" ,
+     "category":"2",
+      "price":"10",
+                                                            
+    "src":"../picters/p36.jpg"    }
+    ,
+        {
+       "name":"חסה עם גזר" ,
+     "category":"2",
+         "price":"10",
+                                                                
+      "src":"../picters/p37.webp"    }
+    
+    , 
+          {
+     "name":"ציפס" ,
+     "category":"4",
+    "price":"10",
+                                                                    
+     "src":"../picters/p38.jpg"    }
+    ,  
+      {
+     "name":"שיפודים" ,
+     "category":"3",
+      "price":"25",
+                                                                        
+     "src":"../picters/p39.WEBP"    }
+    ,   {
+         
+        "name":"תפוח אדמה בשיפוד צלוי" ,
+        "category":"4",
+        "price":"25",
+    
+        "src":"../picters/p40.jpg"    }                                                                   
+    ,   {
+        "name":"סלט חסה וצימוקים" ,
+        "category":"2",
+        "price":"25",
+    
+        "src":"../picters/p40 (2).jpg. jpg"    }
+                                                                            
+    , 
+      {
+    
+        "name":"עוגת גליגה מפוארת" ,
+        "category":"6",
+        "price":"10",
+    
+        "src":"../picters/p41.jpg"    }
+        ,   {
+            "name":"סופגניות" ,
+            "category":"6",
+            "price":"10",
+        
+            "src":"../picters/p42.jpg"    }
+    ,   
+        {                                                                
+            "name":"גלידה אישית" ,
+            "category":"6",
+            "price":"10",
+        
+            "src":"../picters/p43.webp"    }
+    ,   {
+             "name":"גלידה קרם" ,
+             "category":"6",
+             "price":"10",
+            
+                "src":"../picters/p44.jpg"    }
+    ,   {
+               "name":"גלידה לבנה" ,
+               "category":"6",
+              "price":"10",
+                
+              "src":"../picters/p45.webp"    }
+    ,   {
+            "name":"גלידה פשוטה",
+         "category":"6",
+          "price":"10",
+                    
+           "src":"../picters/p46.jpg"    }
+                     
+      
+          
+]
